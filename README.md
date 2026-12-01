@@ -26,14 +26,46 @@
 <sub><a href="https://verify.ai-driven-dev.fr/u/doheto">Badge</a> · <a href="https://www.linkedin.com/in/gildas-avocegamou">LinkedIn</a></sub>
 </td>
 <td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/zaelech"><img src="data/members/zaelech/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>Éric Chaurial</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/zaelech">Badge</a> · <a href="https://www.linkedin.com/in/echaurial/">LinkedIn</a></sub>
+</td>
+<td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/Vincent-DARIBO"><img src="data/members/Vincent-DARIBO/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>Vincent Daribo</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/Vincent-DARIBO">Badge</a> · <a href="https://www.linkedin.com/in/vincent-daribo-6165511b7/">LinkedIn</a></sub>
+</td>
+<td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/dkp-consult"><img src="data/members/dkp-consult/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>Pierre Debski</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/dkp-consult">Badge</a> · <a href="https://www.linkedin.com/in/pierre-debski/">LinkedIn</a></sub>
+</td>
+<td align="center" width="140">
 <a href="https://verify.ai-driven-dev.fr/u/jdm-web"><img src="data/members/jdm-web/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
 <b>Jeremy Desvaux de Marigny</b><br/>
 <sub><a href="https://verify.ai-driven-dev.fr/u/jdm-web">Badge</a> · <a href="https://www.linkedin.com/in/jeremydesvaux/">LinkedIn</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/TheShinriel"><img src="data/members/TheShinriel/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>François Duval</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/TheShinriel">Badge</a> · <a href="https://www.linkedin.com/in/francois-duval-freelance/">LinkedIn</a></sub>
+</td>
+<td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/guillaume-gorret"><img src="data/members/guillaume-gorret/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>Guillaume Gorret</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/guillaume-gorret">Badge</a> · <a href="https://www.linkedin.com/in/guillaume-gorret/">LinkedIn</a></sub>
 </td>
 <td align="center" width="140">
 <a href="https://verify.ai-driven-dev.fr/u/tkman59"><img src="data/members/tkman59/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
 <b>Thierry Kwiatkowski</b><br/>
 <sub><a href="https://verify.ai-driven-dev.fr/u/tkman59">Badge</a> · <a href="https://www.linkedin.com/in/thierry-kwiatkowski">LinkedIn</a></sub>
+</td>
+<td align="center" width="140">
+<a href="https://verify.ai-driven-dev.fr/u/davidmohamedfr"><img src="data/members/davidmohamedfr/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
+<b>David Mohamed</b><br/>
+<sub><a href="https://verify.ai-driven-dev.fr/u/davidmohamedfr">Badge</a> · <a href="https://www.linkedin.com/in/davidmohamedfr/">LinkedIn</a></sub>
 </td>
 <td align="center" width="140">
 <a href="https://verify.ai-driven-dev.fr/u/templth"><img src="data/members/templth/photo.webp" width="72" height="72" style="border-radius:50%"/></a><br/>
