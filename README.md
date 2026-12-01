@@ -75,7 +75,7 @@
 </tr>
 </table>
 
-Annuaire complet (vérifié en direct depuis les badges signés) : **[verify.ai-driven-dev.fr/communaute](https://verify.ai-driven-dev.fr/communaute)**.
+Cliquer sur un membre ouvre son badge, vérifié dans le navigateur. Liste à jour au format JSON (révoqués exclus) : **[directory.json](https://ai-driven-dev.github.io/badges/directory.json)**.
 
 ---
 
