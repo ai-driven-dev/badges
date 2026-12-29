@@ -15,7 +15,7 @@ function fakeResponse({ ok = true, status = 200, type = 'image/jpeg', body = new
 async function jpegWithExif() {
   return sharp({ create: { width: 800, height: 1000, channels: 3, background: '#336699' } })
     .jpeg()
-    .withExif({ IFD0: { ImageDescription: 'x' }, GPS: { GPSLatitude: '48/1 0/1 0/1' } })
+    .withExif({ IFD0: { ImageDescription: 'x' }, IFD3: { GPSLatitude: '48/1 0/1 0/1' } })
     .toBuffer();
 }
 
