@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths: [".github/scripts/**", "site/**"]
   pull_request:
-    paths: [".github/scripts/**", "site/**"]
+    paths: [".github/scripts/**", "site/**", ".github/workflows/**", "renovate.json"]
 
 permissions:
   contents: read
