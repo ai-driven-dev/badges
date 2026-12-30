@@ -35,7 +35,7 @@ jobs:
 
       - name: Jeton de l'App secret-writer
         id: apptoken
-        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547 # v1
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3
         with:
           app-id: ${{ secrets.KEY_WRITER_APP_ID }}
           private-key: ${{ secrets.KEY_WRITER_APP_PRIVATE_KEY }}
