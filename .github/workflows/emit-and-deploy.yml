@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: signing   # main uniquement, expose SIGNING_PRIVATE_KEY (pas d'approbation)
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0   # historique complet : dater chaque membre par son commit d'ajout
           lfs: true        # récupérer les vraies photos (objets LFS), pas les pointeurs
